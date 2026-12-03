@@ -17,8 +17,8 @@ modules:
     sources:
       - type: git
         url: https://gitlab.com/kicad/libraries/kicad-footprints.git
-        commit: f8440fa61a5690b48b325c891fdb99c0038a5a59
-        tag: 10.0.8-rc1
+        commit: eccfd9e53926f0d28096f0b80a9e49ecb21f19f5
+        tag: 10.0.9-rc1
         x-checker-data:
           type: json
           url: https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-footprints/repository/tags
